@@ -3,7 +3,7 @@
  * Lädt alle Programmdateien bei der Installation vorab; danach läuft die App ohne Netz.
  * Eine neue Version wartet, bis die Nutzerin „Jetzt aktualisieren“ antippt (Bauplan 8.3).
  */
-const VERSION = '0.9.32-d09164fb9635';
+const VERSION = '0.9.33-9c434a8778fc';
 const FILES = ["index.html","app.js","manifest.webmanifest","icon.png","neu.png"];
 const CACHE = `haushaltsbuch-${VERSION}`;
 
